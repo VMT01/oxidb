@@ -1,0 +1,18 @@
+[package]
+name = "oxidb"
+version = "0.1.0"
+edition = "2024"
+authors = ["Bristle Vu - vuminhthanh8501@gmail.com"]
+description = "OxiDB - A simple Database Engine"
+
+[[bin]]
+name = "oxidb-cli"
+path = "src/bin/main.rs"
+
+[lib]
+name = "oxidb"
+path = "src/lib.rs"
+
+[dependencies]
+itoa = "1.0.15"
+ryu = "1.0.20"
